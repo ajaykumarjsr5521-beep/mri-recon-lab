@@ -1,0 +1,15 @@
+{
+  "coils": 8,
+  "solvers": [
+    {
+      "method": "CG-SENSE, 5 iterations",
+      "numpy_ms": 135.45460000000276,
+      "cpp_ms": 46.230199999968136
+    },
+    {
+      "method": "Wavelet FISTA, 30 iterations",
+      "numpy_ms": 792.6914999999326,
+      "cpp_ms": 244.9331999999913
+    }
+  ]
+}

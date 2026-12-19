@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68", "pybind11>=2.12"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mrirecon"
+version = "0.1.0"
+description = "Simulated parallel MRI reconstruction: C++ iterative solvers and a U-Net"
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy", "matplotlib", "onnxruntime"]
+
+[project.optional-dependencies]
+train = ["torch", "onnx", "onnxscript"]
+dev = ["pytest"]
+
+[tool.setuptools]
+packages = ["mrirecon"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--strict-markers"
+markers = ["req(id): requirement in docs/SPEC.md that the test checks"]
